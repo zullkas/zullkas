@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**zullkas/zullkas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate **Web Developer** who loves building responsive, user-friendly websites and web applications. I enjoy turning ideas into reality through clean, efficient code.
 
-Here are some ideas to get you started:
+## 🚀 What I Do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Develop modern, responsive web applications
+- 🎨 Create intuitive and engaging user interfaces
+- 🔧 Build scalable backend solutions
+- 🌐 Work with both frontend and backend technologies
+
+## 🛠️ Technologies & Tools
+
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Backend:** Node.js, Python
+- **Databases:** MySQL, MongoDB
+- **Tools:** Git, VS Code, Docker
+
+## 📫 Let's Connect
+
+Feel free to reach out if you'd like to collaborate on a project or just want to chat about web development!
+
+---
+
+⭐️ *Always learning, always growing* ⭐️
