@@ -1,6 +1,6 @@
 # Hi there! 👋
 
-I'm a passionate **Web Developer** who loves building responsive, user-friendly websites and web applications. I enjoy turning ideas into reality through clean, efficient code.
+I'm a passionate **Web Developer** who loves building user-friendly web applications. I enjoy turning ideas into reality through clean, efficient code.
 
 ## 🚀 What I Do
 
@@ -11,14 +11,17 @@ I'm a passionate **Web Developer** who loves building responsive, user-friendly 
 
 ## 🛠️ Technologies & Tools
 
-- **Frontend:** HTML, CSS, JavaScript, React
-- **Backend:** Node.js, Python
-- **Databases:** MySQL, MongoDB
-- **Tools:** Git, VS Code, Docker
+- **Frontend:** HTML, CSS, JavaScript, VueJS
+- **Backend:** PHP, Laravel, Symfony
+- **Databases:** MySQL, PostgreSQL, Clickhouse
+- **Tools:** Git, PHPStorm, Docker
 
 ## 📫 Let's Connect
 
 Feel free to reach out if you'd like to collaborate on a project or just want to chat about web development!
+- Website: https://aftinescu.com/
+- LinkedIn: https://www.linkedin.com/in/raduaftinescu
+
 
 ---
 
